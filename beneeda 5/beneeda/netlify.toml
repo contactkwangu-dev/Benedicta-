@@ -1,0 +1,24 @@
+[build]
+command = "npm run build"
+publish = "dist"
+functions = "netlify/functions"
+
+[[redirects]]
+from = "/sitemap.xml"
+to = "/.netlify/functions/sitemap"
+status = 200
+
+[[redirects]]
+from = "/products/*"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/payment/verify"
+to = "/index.html"
+status = 200
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
